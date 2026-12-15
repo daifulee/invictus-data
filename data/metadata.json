@@ -1,9 +1,9 @@
 {
   "schema_version": "1.1",
   "script_version": "1.0.6",
-  "last_run_utc": "2026-12-14T10:38:52+00:00",
-  "last_data_date": "2026-12-11",
-  "row_count": 406,
+  "last_run_utc": "2026-12-15T16:42:11+00:00",
+  "last_data_date": "2026-12-15",
+  "row_count": 407,
   "last_action": "inserted",
   "columns": [
     "date",
