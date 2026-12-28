@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27T18:30:56.345873Z",
-  "based_on_date": "2026-12-27",
+  "updated": "2026-12-28T23:26:31.370294Z",
+  "based_on_date": "2026-12-28",
   "by": "GHA auto compute_target_weights.py v1.2 (Legio L1 beta, Yahoo v8)",
   "engine": "Legio v2.11 mom_score (base × vol_penalty × momma_mp)",
   "data_source": "Yahoo v8 chart API (query1.finance.yahoo.com)",
   "coverage": "20/20",
   "weights": {
-    "CIBR": 0.392416,
-    "XLE": 0.17545,
-    "XLV": 0.133933,
-    "ITA": 0.065207,
-    "INDA": 0.054183,
-    "XLF": 0.039406,
-    "XLU": 0.039406,
-    "달러RP(수시형)": 0.099999
+    "CIBR": 0.381096,
+    "XLE": 0.188361,
+    "XLV": 0.131488,
+    "ITA": 0.062463,
+    "INDA": 0.058817,
+    "XLU": 0.040832,
+    "XLF": 0.036943,
+    "달러RP(수시형)": 0.1
   },
   "top7": [
     "CIBR",
@@ -21,8 +21,8 @@
     "XLV",
     "ITA",
     "INDA",
-    "XLF",
-    "XLU"
+    "XLU",
+    "XLF"
   ],
   "rp_pct": 10.0,
   "override_status": "auto_beta_not_claude_final",
