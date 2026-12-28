@@ -1,10 +1,10 @@
 {
   "schema_version": "1.1",
   "script_version": "1.0.6",
-  "last_run_utc": "2026-12-25T03:00:44+00:00",
+  "last_run_utc": "2026-12-28T02:46:27+00:00",
   "last_data_date": "2026-12-24",
   "row_count": 413,
-  "last_action": "inserted",
+  "last_action": "updated",
   "columns": [
     "date",
     "as_of",
@@ -138,7 +138,7 @@
   "last_stats": {
     "yahoo_success": 41,
     "yahoo_fail": 0,
-    "fred_success": 25,
-    "fred_fail": 1
+    "fred_success": 26,
+    "fred_fail": 0
   }
 }
